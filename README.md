@@ -8,7 +8,7 @@ Given the **title** of a Stack Overflow question, predict its **primary tag** (t
 | | Model | File |
 |:--|:--|:--|
 | Machine learning | TF-IDF (words and word pairs) + Logistic Regression | `models/stackoverflow_tfidf_logreg_Oscar_Hunaut.joblib` (4 MB, in the repo) |
-| Deep learning | `bert-base-uncased` fine-tuned | `models/stackoverflow_bert_Oscar_Hunaut/` (419 MB) |
+| Deep learning | `bert-base-uncased` fine-tuned | `models/stackoverflow_bert_Oscar_Hunaut/` (419 MB, see [Download the BERT model](#download-the-bert-model)) |
 
 Terms are defined in [GLOSSARY.md](GLOSSARY.md).
 
@@ -48,6 +48,12 @@ python -m venv .venv
 # Windows: .venv\Scripts\activate    macOS / Linux: source .venv/bin/activate
 pip install -r requirements.txt
 ```
+
+## Download the BERT model
+
+The BERT weights are too large for git. Download `stackoverflow_bert_Oscar_Hunaut.zip` from the
+[v1.0 release](https://github.com/CrispyChicken2/stackoverflow-tag-prediction/releases/tag/v1.0) and unzip it into
+`models/`, so that `models/stackoverflow_bert_Oscar_Hunaut/config.json` exists. Or retrain it (below).
 
 ## Use
 
