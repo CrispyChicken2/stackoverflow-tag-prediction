@@ -1,0 +1,80 @@
+{
+  "chosen": "logreg C=100",
+  "validation": {
+    "logreg C=1": {
+      "accuracy": 0.43641618497109824,
+      "macro_f1": 0.30254061159209666,
+      "top3_accuracy": 0.6473988439306358
+    },
+    "logreg C=3": {
+      "accuracy": 0.5173410404624278,
+      "macro_f1": 0.4836762006031629,
+      "top3_accuracy": 0.7225433526011561
+    },
+    "logreg C=10": {
+      "accuracy": 0.5317919075144508,
+      "macro_f1": 0.5288513275483063,
+      "top3_accuracy": 0.7283236994219653
+    },
+    "logreg C=30": {
+      "accuracy": 0.5202312138728323,
+      "macro_f1": 0.5213288806071774,
+      "top3_accuracy": 0.7456647398843931
+    },
+    "logreg C=100": {
+      "accuracy": 0.5260115606936416,
+      "macro_f1": 0.5347423732676105,
+      "top3_accuracy": 0.7456647398843931
+    },
+    "linear_svm C=0.1": {
+      "accuracy": 0.5115606936416185,
+      "macro_f1": 0.4872730285942013,
+      "top3_accuracy": 0.7283236994219653
+    },
+    "linear_svm C=0.3": {
+      "accuracy": 0.5289017341040463,
+      "macro_f1": 0.5358686526468296,
+      "top3_accuracy": 0.7485549132947977
+    },
+    "linear_svm C=1": {
+      "accuracy": 0.5202312138728323,
+      "macro_f1": 0.5239425635575082,
+      "top3_accuracy": 0.7369942196531792
+    },
+    "linear_svm C=3": {
+      "accuracy": 0.5260115606936416,
+      "macro_f1": 0.5374445322380873,
+      "top3_accuracy": 0.7225433526011561
+    },
+    "naive_bayes alpha=0.01": {
+      "accuracy": 0.43352601156069365,
+      "macro_f1": 0.38896368243203333,
+      "top3_accuracy": 0.6676300578034682
+    },
+    "naive_bayes alpha=0.03": {
+      "accuracy": 0.42485549132947975,
+      "macro_f1": 0.3191748410495234,
+      "top3_accuracy": 0.6734104046242775
+    },
+    "naive_bayes alpha=0.1": {
+      "accuracy": 0.36416184971098264,
+      "macro_f1": 0.16697339780001172,
+      "top3_accuracy": 0.630057803468208
+    },
+    "naive_bayes alpha=0.3": {
+      "accuracy": 0.3352601156069364,
+      "macro_f1": 0.13219584446233534,
+      "top3_accuracy": 0.5722543352601156
+    },
+    "logreg C=100, default tokenization": {
+      "accuracy": 0.4913294797687861,
+      "macro_f1": 0.5113909584143962,
+      "top3_accuracy": 0.7196531791907514
+    }
+  },
+  "test": {
+    "accuracy": 0.5389048991354467,
+    "macro_f1": 0.5096269256159873,
+    "top3_accuracy": 0.729106628242075
+  }
+}

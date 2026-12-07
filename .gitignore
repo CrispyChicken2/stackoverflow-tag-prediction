@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+# BERT weights (~440 MB) are published as a GitHub Release asset, not committed
+models/stackoverflow_bert_Oscar_Hunaut/
+*.zip
+.env
